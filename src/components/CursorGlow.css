@@ -1,0 +1,18 @@
+.cursor-glow {
+  background: radial-gradient(circle, var(--cursor-glow), var(--transparent) 68%);
+  border-radius: 50%;
+  height: 360px;
+  left: -180px;
+  pointer-events: none;
+  position: fixed;
+  top: -180px;
+  transition: transform 0.08s ease;
+  width: 360px;
+  z-index: 0;
+}
+
+@media (hover: none) {
+  .cursor-glow {
+    display: none;
+  }
+}

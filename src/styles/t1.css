@@ -1,0 +1,65 @@
+/* 
+ALTERNATE THEME 1: Deep Purple + Rose
+   To use: comment out the active theme above, uncomment this block */
+
+
+
+:root {
+  --bg-main: #0d0514;
+  --bg-section: #130a1e;
+  --bg-card: #1a0f2e;
+  --bg-card-strong: #22103d;
+  --bg-surface: rgba(13, 5, 20, 0.72);
+  --bg-surface-soft: rgba(19, 10, 30, 0.58);
+  --accent-primary: #a855f7;
+  --accent-primary-soft: #c084fc;
+  --accent-primary-bright: #f0abfc;
+  --accent-primary-glow: rgba(168, 85, 247, 0.15);
+  --accent-primary-glow-strong: rgba(168, 85, 247, 0.28);
+  --accent-primary-border: rgba(168, 85, 247, 0.2);
+  --accent-secondary: #ec4899;
+  --accent-secondary-soft: #f472b6;
+  --accent-secondary-light: #f9a8d4;
+  --accent-secondary-glow: rgba(236, 72, 153, 0.15);
+  --accent-secondary-border: rgba(236, 72, 153, 0.22);
+  --text-heading: #fdf4ff;
+  --text-body: #e9d5ff;
+  --text-muted: #a78bca;
+  --text-faint: rgba(233, 213, 255, 0.68);
+  --text-inverse: #ffffff;
+  --nav-bg: rgba(13, 5, 20, 0.88);
+  --nav-border: rgba(168, 85, 247, 0.18);
+  --btn-primary-bg: #a855f7;
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: #c084fc;
+  --btn-outline-text: #f0abfc;
+  --btn-outline-border: rgba(240, 171, 252, 0.35);
+  --border-color: rgba(168, 85, 247, 0.18);
+  --card-hover-border: rgba(168, 85, 247, 0.45);
+  --tag-bg: rgba(168, 85, 247, 0.1);
+  --tag-text: #d8b4fe;
+  --tag-border: rgba(168, 85, 247, 0.25);
+  --tag2-bg: rgba(236, 72, 153, 0.1);
+  --tag2-text: #f9a8d4;
+  --tag2-border: rgba(236, 72, 153, 0.25);
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-bg-strong: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: blur(16px);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --glass-shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.38);
+  --btn-primary-shadow: 0 10px 26px rgba(168, 85, 247, 0.15);
+  --timeline-marker-shadow: 0 0 0 7px rgba(168, 85, 247, 0.15);
+  --cursor-glow: rgba(168, 85, 247, 0.07);
+  --particle-color: rgba(216, 180, 254, 0.68);
+  --particle-line: rgba(216, 180, 254, 0.16);
+  --hero-gradient-a: rgba(168, 85, 247, 0.18);
+  --hero-gradient-b: rgba(236, 72, 153, 0.14);
+  --hero-gradient-c: rgba(13, 5, 20, 0);
+  --focus-ring: rgba(240, 171, 252, 0.32);
+  --divider: rgba(168, 85, 247, 0.12);
+  --divider-strong: rgba(168, 85, 247, 0.22);
+  --transparent: rgba(255, 255, 255, 0);
+  --font-display: "Playfair Display", serif;
+  --font-body: "Space Grotesk", sans-serif;
+}

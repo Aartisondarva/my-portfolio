@@ -1,0 +1,40 @@
+.soft-skills__grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1.15fr 0.85fr;
+}
+
+.soft-skills__card {
+  padding: 28px;
+}
+
+.soft-skills__card h3 {
+  color: var(--text-heading);
+  font-size: 1.2rem;
+  margin-bottom: 18px;
+}
+
+.soft-skills__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.soft-skills__languages {
+  color: var(--text-body);
+  display: grid;
+  gap: 12px;
+}
+
+.soft-skills__languages p {
+  background: var(--bg-surface-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+@media (max-width: 760px) {
+  .soft-skills__grid {
+    grid-template-columns: 1fr;
+  }
+}

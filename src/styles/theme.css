@@ -1,0 +1,93 @@
+/* ============================================================
+   THEME FILE - src/styles/theme.css
+   To change the theme, edit ONLY this file.
+   Uncomment one of the alternate themes below and
+   comment out the active one. Zero other files to touch.
+   ============================================================ */
+
+/* ACTIVE THEME: Slate Blue + Teal (Dark) */
+
+:root {
+  /* Backgrounds */
+  --bg-main: #0b1120;
+  --bg-section: #111c35;
+  --bg-card: #141f38;
+  --bg-card-strong: #172642;
+  --bg-surface: rgba(11, 17, 32, 0.72);
+  --bg-surface-soft: rgba(17, 28, 53, 0.58);
+
+  /* Primary Accent - Teal */
+  --accent-primary: #14b8a6;
+  --accent-primary-soft: #2dd4bf;
+  --accent-primary-bright: #5eead4;
+  --accent-primary-glow: rgba(20, 184, 166, 0.15);
+  --accent-primary-glow-strong: rgba(20, 184, 166, 0.28);
+  --accent-primary-border: rgba(20, 184, 166, 0.2);
+
+  /* Secondary Accent - Blue */
+  --accent-secondary: #3b82f6;
+  --accent-secondary-soft: #60a5fa;
+  --accent-secondary-light: #93c5fd;
+  --accent-secondary-glow: rgba(59, 130, 246, 0.15);
+  --accent-secondary-border: rgba(59, 130, 246, 0.22);
+
+  /* Text */
+  --text-heading: #f0f9ff;
+  --text-body: #cbd5e1;
+  --text-muted: #7ea0b8;
+  --text-faint: rgba(203, 213, 225, 0.68);
+  --text-inverse: #001a18;
+
+  /* Navbar */
+  --nav-bg: rgba(11, 17, 32, 0.88);
+  --nav-border: rgba(20, 184, 166, 0.18);
+
+  /* Buttons */
+  --btn-primary-bg: #14b8a6;
+  --btn-primary-text: #001a18;
+  --btn-primary-hover: #2dd4bf;
+  --btn-outline-text: #5eead4;
+  --btn-outline-border: rgba(94, 234, 212, 0.35);
+
+  /* Cards */
+  --border-color: rgba(20, 184, 166, 0.18);
+  --card-hover-border: rgba(20, 184, 166, 0.45);
+
+  /* Tags - Primary */
+  --tag-bg: rgba(20, 184, 166, 0.1);
+  --tag-text: #5eead4;
+  --tag-border: rgba(20, 184, 166, 0.22);
+
+  /* Tags - Secondary */
+  --tag2-bg: rgba(59, 130, 246, 0.1);
+  --tag2-text: #93c5fd;
+  --tag2-border: rgba(59, 130, 246, 0.22);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-bg-strong: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: blur(16px);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --glass-shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.38);
+  --btn-primary-shadow: 0 10px 26px rgba(20, 184, 166, 0.15);
+  --timeline-marker-shadow: 0 0 0 7px rgba(20, 184, 166, 0.15);
+
+  /* Effects */
+  --cursor-glow: rgba(20, 184, 166, 0.07);
+  --particle-color: rgba(45, 212, 191, 0.68);
+  --particle-line: rgba(45, 212, 191, 0.16);
+  --hero-gradient-a: rgba(20, 184, 166, 0.18);
+  --hero-gradient-b: rgba(59, 130, 246, 0.14);
+  --hero-gradient-c: rgba(11, 17, 32, 0);
+  --focus-ring: rgba(94, 234, 212, 0.32);
+
+  /* Divider */
+  --divider: rgba(20, 184, 166, 0.12);
+  --divider-strong: rgba(20, 184, 166, 0.22);
+  --transparent: rgba(255, 255, 255, 0);
+
+  /* Fonts */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Space Grotesk', sans-serif;
+}
