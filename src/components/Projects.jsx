@@ -26,6 +26,11 @@ const projects = [
     description: 'Responsive feedback form website with backend database storage, clean UI layout, and smooth form submission experience.',
     tags: ['Forms', 'Database', 'Responsive UI'],
   },
+  {
+    name: 'Service Tracker',
+    description: 'A React.js based application designed to manage and track service records through a clean, user-friendly interface with reusable components and responsive design.',
+    tags: ['React.js', 'Javascript', 'CSS', 'React Hooks' ],
+  },
 ]
 
 export default function Projects() {
